@@ -12,7 +12,7 @@ You can find more details on my [portfolio page](https://jonathan-le-roux.github
 
 - [AI impact on students](https://github.com/Jonathan-Le-Roux/AI_impact_on_students)
 - [Movie Recommendation System](https://github.com/Jonathan-Le-Roux/MovieRecommender)
-- [NYC complain data](https://github.com/Jonathan-Le-Roux/aws-nyc311-lejonath)
+- [NYC complaint analysis](https://github.com/Jonathan-Le-Roux/aws-nyc311-lejonath)
 
 ## Skills
 
